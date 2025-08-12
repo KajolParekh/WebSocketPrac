@@ -1,0 +1,14 @@
+{
+  "name": "scalable-websocket-chat",
+  "version": "1.0.0",
+  "description": "Scalable WebSocket chat application using Redis Pub/Sub",
+  "main": "websocket-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node websocket-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "redis": "^4.0.0" 
+  }
+}

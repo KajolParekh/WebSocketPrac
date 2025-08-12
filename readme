@@ -1,0 +1,20 @@
+# Scalable WebSocket chat application
+
+
+## A sample project about scaling WebSockets to millions of connections. The core idea is to use multiple WebSocket servers, Redis Pub/Sub for message broadcasting, and a load balancer (like Nginx) for distributing connections.
+
+## Architecture components
+
+_*WebSocket Servers (Node.js)*_: Handle client connections and broadcast messages through Redis Pub/Sub.
+_*Redis Pub/Sub*_: Acts as the messaging backbone for distributing chat messages between WebSocket servers.
+_*Load Balancer*_ (conceptual): The load balancer's behavior is simulated by running multiple WebSocket servers for this sample. In a production environment, use something like Nginx, according to nishaanth.com.
+_*Client (HTML/JavaScript)*_: Connects to a WebSocket server and sends/receives messages.
+
+
+## Project setup
+_*Install Node.js and Redis*_: Ensure Node.js is installed. Refer to previous instructions for starting a Redis server.
+_*Create project directory and files*_:
+    1. websocket-server.js (WebSocket server logic)
+    2. client.html (Simple HTML client)
+    3. package.json (Node.js project dependencies)
+
